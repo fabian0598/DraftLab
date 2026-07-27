@@ -1,0 +1,47 @@
+{
+  "name": "brawl-ranked-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI-first, map-aware Brawl Stars Ranked draft assistant with an optional local web interface",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "bin": { "draftlab": "./bin/draftlab.mjs" },
+  "scripts": {
+    "cli": "node bin/draftlab.mjs",
+    "install:cli": "node bin/install.mjs",
+    "dev": "concurrently -k \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "build": "tsc -b && vite build",
+    "build:cli": "node scripts/clean-cli.mjs && tsc -p tsconfig.cli.json",
+    "package:cli": "npm run build:cli && node scripts/package-cli.mjs",
+    "smoke:cli": "node scripts/smoke-cli-package.mjs",
+    "start": "NODE_ENV=production tsx server/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "@fastify/static": "^10.1.2",
+    "better-sqlite3": "^12.2.0",
+    "fastify": "^5.6.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "recharts": "^3.1.2",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^24.3.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.2",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.4",
+    "vitest": "^3.2.4"
+  }
+}

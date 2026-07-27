@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title description">
+  <title id="title">DraftLab CLI preview</title>
+  <desc id="description">A terminal window showing DraftLab's map search and Ranked team workflow.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17112a"/>
+      <stop offset="1" stop-color="#07131d"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#02040a" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#background)"/>
+  <circle cx="1120" cy="80" r="250" fill="#6f52d9" opacity=".09"/>
+  <circle cx="120" cy="650" r="220" fill="#24b8d6" opacity=".07"/>
+  <g filter="url(#shadow)">
+    <rect x="90" y="62" width="1100" height="596" rx="18" fill="#090d17" stroke="#2d3548" stroke-width="2"/>
+    <path d="M90 80a18 18 0 0 1 18-18h1064a18 18 0 0 1 18 18v42H90z" fill="#151a27"/>
+    <circle cx="124" cy="92" r="7" fill="#ef6683"/>
+    <circle cx="148" cy="92" r="7" fill="#f5b84b"/>
+    <circle cx="172" cy="92" r="7" fill="#45d298"/>
+    <text x="640" y="98" text-anchor="middle" fill="#778198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">draftlab — ranked draft assistant</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="126" y="164" fill="#f39a52" font-size="18">◆</text>
+    <text x="152" y="164" fill="#f2f4fb" font-size="18" font-weight="700">DRAFTLAB</text>
+    <text x="286" y="164" fill="#6d7588" font-size="14">DATA  /  TEAM  /</text>
+    <text x="428" y="164" fill="#f39a52" font-size="14" font-weight="700">MATCH</text>
+
+    <text x="126" y="218" fill="#f2f4fb" font-size="24" font-weight="700">Find the map</text>
+    <text x="126" y="262" fill="#f39a52" font-size="19">❯</text>
+    <text x="154" y="262" fill="#d8deea" font-size="18">bounty</text>
+    <rect x="228" y="247" width="3" height="22" rx="1" fill="#f39a52"/>
+
+    <rect x="116" y="292" width="1038" height="48" rx="8" fill="#1c2032" stroke="#5d4a9e"/>
+    <text x="130" y="322" fill="#f39a52" font-size="18">❯</text>
+    <text x="160" y="322" fill="#ffffff" font-size="17" font-weight="700">Canal Grande</text>
+    <text x="430" y="322" fill="#7c879d" font-size="16">– Bounty</text>
+
+    <text x="160" y="376" fill="#c9d0dd" font-size="17" font-weight="700">Shooting Star</text>
+    <text x="430" y="376" fill="#7c879d" font-size="16">– Bounty</text>
+    <text x="160" y="424" fill="#c9d0dd" font-size="17" font-weight="700">Layer Cake</text>
+    <text x="430" y="424" fill="#7c879d" font-size="16">– Bounty</text>
+    <text x="160" y="472" fill="#c9d0dd" font-size="17" font-weight="700">Hideout</text>
+    <text x="430" y="472" fill="#7c879d" font-size="16">– Bounty</text>
+
+    <line x1="126" y1="514" x2="1154" y2="514" stroke="#202738"/>
+    <text x="126" y="552" fill="#69748b" font-size="14">Team</text>
+    <text x="184" y="552" fill="#dbe1ec" font-size="14">Local Player</text>
+    <text x="300" y="552" fill="#a78cff" font-size="14">#DEMO</text>
+    <text x="382" y="552" fill="#4a5366" font-size="14">•</text>
+    <text x="406" y="552" fill="#dbe1ec" font-size="14">Teammate</text>
+    <text x="502" y="552" fill="#a78cff" font-size="14">#PLAYER2</text>
+
+    <text x="126" y="610" fill="#69748b" font-size="13">Type map or mode  •  Tab cycles matches  •  Enter confirms  •  :team  :data  :refresh  :maxed  :quit</text>
+  </g>
+</svg>

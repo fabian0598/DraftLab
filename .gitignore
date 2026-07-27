@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/
+.env
+*.log
+test-results/
+.DS_Store
+coverage/
+release/
+.release-staging/
+*.tgz
+*.zip

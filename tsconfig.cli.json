@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.node.json",
+  "compilerOptions": {
+    "composite": false,
+    "outDir": "./dist/cli",
+    "tsBuildInfoFile": "./dist/types/cli.tsbuildinfo"
+  },
+  "include": ["server/cli.ts", "shared"],
+  "exclude": ["server/**/*.test.ts", "shared/**/*.test.ts"]
+}

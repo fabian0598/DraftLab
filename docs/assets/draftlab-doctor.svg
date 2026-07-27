@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title description">
+  <title id="title">DraftLab doctor preview</title>
+  <desc id="description">An illustrative terminal health check showing runtime, evidence, collector, and API status.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#181126"/>
+      <stop offset=".55" stop-color="#08141e"/>
+      <stop offset="1" stop-color="#071a18"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#02040a" flood-opacity=".65"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#background)"/>
+  <circle cx="1120" cy="100" r="230" fill="#45d298" opacity=".06"/>
+  <circle cx="130" cy="640" r="260" fill="#8b6cf6" opacity=".07"/>
+  <g filter="url(#shadow)">
+    <rect x="110" y="42" width="1060" height="636" rx="18" fill="#090d17" stroke="#2d3548" stroke-width="2"/>
+    <path d="M110 60a18 18 0 0 1 18-18h1024a18 18 0 0 1 18 18v42H110z" fill="#151a27"/>
+    <circle cx="144" cy="72" r="7" fill="#ef6683"/>
+    <circle cx="168" cy="72" r="7" fill="#f5b84b"/>
+    <circle cx="192" cy="72" r="7" fill="#45d298"/>
+    <text x="640" y="78" text-anchor="middle" fill="#778198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">draftlab --doctor</text>
+    <rect x="1040" y="60" width="88" height="24" rx="12" fill="#272038"/>
+    <text x="1084" y="76" text-anchor="middle" fill="#a78cff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700">EXAMPLE</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="146" y="144" fill="#f39a52" font-size="18">◆</text>
+    <text x="174" y="144" fill="#f2f4fb" font-size="20" font-weight="700">DraftLab doctor</text>
+    <text x="146" y="176" fill="#778198" font-size="13">A readable inventory of the local runtime and every evidence source.</text>
+
+    <text x="146" y="226" fill="#a78cff" font-size="12" font-weight="700">RUNTIME</text>
+    <text x="146" y="260" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="260" fill="#cfd6e3" font-size="15">Node</text>
+    <text x="1068" y="260" text-anchor="end" fill="#f2f4fb" font-size="15">v22.22.3</text>
+    <text x="146" y="296" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="296" fill="#cfd6e3" font-size="15">Database</text>
+    <text x="1068" y="296" text-anchor="end" fill="#8993a7" font-size="14">~/.local/share/draftlab/draftlab.sqlite</text>
+
+    <line x1="146" y1="324" x2="1134" y2="324" stroke="#202738"/>
+    <text x="146" y="356" fill="#a78cff" font-size="12" font-weight="700">EVIDENCE</text>
+    <text x="146" y="392" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="392" fill="#cfd6e3" font-size="15">Ranked maps</text>
+    <text x="1068" y="392" text-anchor="end" fill="#f2f4fb" font-size="15">13</text>
+    <text x="146" y="428" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="428" fill="#cfd6e3" font-size="15">Source-separated evidence rows</text>
+    <text x="1068" y="428" text-anchor="end" fill="#f2f4fb" font-size="15">1,248</text>
+    <text x="146" y="464" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="464" fill="#cfd6e3" font-size="15">Official API observations</text>
+    <text x="1068" y="464" text-anchor="end" fill="#f2f4fb" font-size="15">624 • 418 rank-aware</text>
+    <text x="146" y="500" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="500" fill="#cfd6e3" font-size="15">Unknown use rates</text>
+    <text x="1068" y="500" text-anchor="end" fill="#f39a52" font-size="15">preserved as unknown</text>
+
+    <line x1="146" y1="528" x2="1134" y2="528" stroke="#202738"/>
+    <text x="146" y="560" fill="#a78cff" font-size="12" font-weight="700">COLLECTOR + NETWORK</text>
+    <text x="146" y="596" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="596" fill="#cfd6e3" font-size="15">Ranked collector</text>
+    <text x="1068" y="596" text-anchor="end" fill="#f2f4fb" font-size="15">2,416 battles • 182/205 players polled</text>
+    <text x="146" y="632" fill="#45d298" font-size="16">✓</text>
+    <text x="176" y="632" fill="#cfd6e3" font-size="15">Official API token</text>
+    <text x="1068" y="632" text-anchor="end" fill="#45d298" font-size="15">configured</text>
+  </g>
+</svg>
